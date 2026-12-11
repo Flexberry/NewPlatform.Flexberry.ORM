@@ -35,10 +35,6 @@
         <dependency id="NewPlatform.Flexberry.ORM" version="8.0.0" />
 		  <dependency id="System.Data.SqlClient" version="4.9.0" />
       </group>
-		<group targetFramework="net6.0">
-			<dependency id="NewPlatform.Flexberry.ORM" version="8.0.0" />
-			<dependency id="System.Data.SqlClient" version="4.9.0" />
-		</group>
 		<group targetFramework="net7.0">
 			<dependency id="NewPlatform.Flexberry.ORM" version="8.0.0" />
 			<dependency id="System.Data.SqlClient" version="4.9.0" />
@@ -59,9 +55,6 @@
     <file src="ICSSoft.STORMNET.Business.MSSQLDataService\bin\$configuration$\netstandard2.0\ICSSoft.STORMNET.Business.MSSQLDataService.dll" target="lib\netstandard2.0\ICSSoft.STORMNET.Business.MSSQLDataService.dll" />
     <file src="ICSSoft.STORMNET.Business.MSSQLDataService\bin\$configuration$\netstandard2.0\ICSSoft.STORMNET.Business.MSSQLDataService.xml" target="lib\netstandard2.0\ICSSoft.STORMNET.Business.MSSQLDataService.xml" />
 
-	  <file src="ICSSoft.STORMNET.Business.MSSQLDataService\bin\$configuration$\net6.0\ICSSoft.STORMNET.Business.MSSQLDataService.dll" target="lib\net6.0\ICSSoft.STORMNET.Business.MSSQLDataService.dll" />
-    <file src="ICSSoft.STORMNET.Business.MSSQLDataService\bin\$configuration$\net6.0\ICSSoft.STORMNET.Business.MSSQLDataService.xml" target="lib\net6.0\ICSSoft.STORMNET.Business.MSSQLDataService.xml" />
-	
 	  <file src="ICSSoft.STORMNET.Business.MSSQLDataService\bin\$configuration$\net7.0\ICSSoft.STORMNET.Business.MSSQLDataService.dll" target="lib\net7.0\ICSSoft.STORMNET.Business.MSSQLDataService.dll" />
 	  <file src="ICSSoft.STORMNET.Business.MSSQLDataService\bin\$configuration$\net7.0\ICSSoft.STORMNET.Business.MSSQLDataService.xml" target="lib\net7.0\ICSSoft.STORMNET.Business.MSSQLDataService.xml" />
 	  <file src="ICSSoft.STORMNET.Business.MSSQLDataService\bin\$configuration$\net10.0\ICSSoft.STORMNET.Business.MSSQLDataService.dll" target="lib\net10.0\ICSSoft.STORMNET.Business.MSSQLDataService.dll" />

@@ -17,7 +17,7 @@ namespace ICSSoft.STORMNET.Business.LINQProvider.Tests
     {
         private readonly ExternalLangDef ldef = ExternalLangDef.LanguageDef;
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
         /// <summary>
         /// DateOnly равно константе.
         /// </summary>
