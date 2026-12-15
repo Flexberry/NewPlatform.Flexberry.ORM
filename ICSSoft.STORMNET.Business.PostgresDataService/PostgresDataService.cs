@@ -596,7 +596,7 @@
                 return "cast(" + value + " as timestamp)";
             }
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
             if (valType == typeof(DateOnly))
             {
                 return "cast(" + value + " as date)";
@@ -631,7 +631,7 @@
                     return "timestamp'" + dt.ToString("yyyy-MM-dd HH:mm:ss.fff") + "'";
                 }
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
                 if (value is DateOnly)
                 { // Поддержка типа DateOnly только с .NET 6.
                     DateOnly d = (DateOnly)value;

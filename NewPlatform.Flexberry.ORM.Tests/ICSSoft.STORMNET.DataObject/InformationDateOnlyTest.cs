@@ -13,7 +13,7 @@ namespace ICSSoft.STORMNET.Tests.DataObject
     /// </summary>
     public class InformationDateOnlyTest
     {
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
         [Fact]
         public void SetPropValueByName_DateTime_To_DateOnly()
         {

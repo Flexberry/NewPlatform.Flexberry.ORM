@@ -216,7 +216,7 @@
             Assert.Equal(LangDef.NumericType.NetCompatibilityType, FunctionHelper.GetObjectType(typeof(NullableDecimal)).NetCompatibilityType);
         }
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
         [Fact]
         public void GetObjectTypeTest60()
         {

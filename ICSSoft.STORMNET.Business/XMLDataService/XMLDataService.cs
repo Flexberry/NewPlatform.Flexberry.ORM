@@ -1412,7 +1412,7 @@
                 return "'" + ((DateTime)value).ToString(System.Globalization.DateTimeFormatInfo.CurrentInfo.UniversalSortableDateTimePattern) + "'";
             }
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
             if (valType == typeof(DateOnly))
             {
                 return "'" + ((DateOnly)value).ToString("yyyy-MM-dd", System.Globalization.CultureInfo.InvariantCulture) + "'";

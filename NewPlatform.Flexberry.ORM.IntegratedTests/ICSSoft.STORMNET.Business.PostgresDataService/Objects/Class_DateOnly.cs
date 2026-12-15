@@ -31,7 +31,7 @@ namespace IIS.TestClassesForPostgres
 
         private System.DateTime fAttrDate;
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
         private System.DateOnly fAttrDateOnly;
 #else
         private System.DateTime fAttrDateOnly;
@@ -39,13 +39,13 @@ namespace IIS.TestClassesForPostgres
 
         private string fAttrString;
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
         private System.TimeOnly fAttrTimeOnly;
 #else
         private System.DateTime fAttrTimeOnly;
 #endif
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
         private System.DateOnly? fAttrDateOnlyNullable;
 
         private System.TimeOnly? fAttrTimeOnlyNullable;
@@ -93,7 +93,7 @@ namespace IIS.TestClassesForPostgres
         // *** Start programmer edit section *** (Class_DateOnly.AttrDateOnly CustomAttributes)
 
         // *** End programmer edit section *** (Class_DateOnly.AttrDateOnly CustomAttributes)
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
         public virtual System.DateOnly AttrDateOnly
 #else
         public virtual System.DateTime AttrDateOnly
@@ -104,7 +104,7 @@ namespace IIS.TestClassesForPostgres
                 // *** Start programmer edit section *** (Class_DateOnly.AttrDateOnly Get start)
 
                 // *** End programmer edit section *** (Class_DateOnly.AttrDateOnly Get start)
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
                 System.DateOnly result = this.fAttrDateOnly;
 #else
                 System.DateTime result = this.fAttrDateOnly;
@@ -164,7 +164,7 @@ namespace IIS.TestClassesForPostgres
         // *** Start programmer edit section *** (Class_DateOnly.AttrTimeOnly CustomAttributes)
 
         // *** End programmer edit section *** (Class_DateOnly.AttrTimeOnly CustomAttributes)
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
         public virtual System.TimeOnly AttrTimeOnly
 #else
         public virtual System.DateTime AttrTimeOnly
@@ -175,7 +175,7 @@ namespace IIS.TestClassesForPostgres
                 // *** Start programmer edit section *** (Class_DateOnly.AttrTimeOnly Get start)
 
                 // *** End programmer edit section *** (Class_DateOnly.AttrTimeOnly Get start)
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
                 System.TimeOnly result = this.fAttrTimeOnly;
 #else
                 System.DateTime result = this.fAttrTimeOnly;
@@ -197,7 +197,7 @@ namespace IIS.TestClassesForPostgres
             }
         }
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
         /// <summary>
         /// AttrDateOnlyNullable.
         /// </summary>

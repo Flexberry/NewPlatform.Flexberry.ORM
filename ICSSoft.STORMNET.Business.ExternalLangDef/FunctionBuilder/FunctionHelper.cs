@@ -34,7 +34,7 @@
                 typeof(DateTime),
                 typeof(DateTime?),
                 typeof(NullableDateTime),
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
                 typeof(DateOnly),
                 typeof(DateOnly?),
                 typeof(TimeOnly),

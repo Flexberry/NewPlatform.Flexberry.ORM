@@ -356,7 +356,7 @@
                                             return;
                                         }
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
                                         if (propType == typeof(DateOnly))
                                         {
                                             if (DateOnly.TryParse(propValString, out DateOnly doVal))
@@ -603,7 +603,7 @@
 
                                 SetHandler setHandler = GetSetHandler(objType, propInfo);
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
                                 if (PropValue != null && PropValue is DateTime && (propInfo.PropertyType == typeof(DateOnly) || propInfo.PropertyType == typeof(DateOnly?)))
                                 {
                                     var dt = (DateTime)PropValue;
@@ -621,7 +621,7 @@
                                         : (dt.HasValue ? new DateOnly?(new DateOnly(dt.Value.Year, dt.Value.Month, dt.Value.Day)) : null);
                                     setHandler(obj, convertedValue);
                                     return;
-                                } else // Npgsql 5.x (net6.0/net7.0) возвращает TimeSpan для столбцов time; Npgsql 10+ возвращает TimeOnly напрямую.
+                                } else // Npgsql 5.x (net7.0) возвращает TimeSpan для столбцов time; Npgsql 10+ возвращает TimeOnly напрямую.
                                 if (PropValue != null && PropValue is TimeSpan && (propInfo.PropertyType == typeof(TimeOnly) || propInfo.PropertyType == typeof(TimeOnly?)))
                                 {
                                     var ts = (TimeSpan)PropValue;
@@ -4691,7 +4691,7 @@
                     return dtVal1;
                 }
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
                 if (propertyType == typeof(DateOnly))
                 {
                     if (DateOnly.TryParse(propValString, out DateOnly doVal))

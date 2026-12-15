@@ -1,7 +1,7 @@
 ﻿<Project Sdk="Microsoft.NET.Sdk">
 
   <PropertyGroup>
-    <TargetFrameworks>net461;net6.0;net7.0;net10.0</TargetFrameworks>
+    <TargetFrameworks>net461;net7.0;net10.0;net11.0</TargetFrameworks>
     <RootNamespace>NewPlatform.Flexberry.ORM.Tests</RootNamespace>
     <AssemblyName>NewPlatform.Flexberry.ORM.Tests</AssemblyName>
     <AssemblyOriginatorKeyFile>NewPlatform.Flexberry.ORM.Tests.snk</AssemblyOriginatorKeyFile>
@@ -21,12 +21,12 @@
     </PackageReference>
   </ItemGroup>
 
-  <ItemGroup Condition="'$(TargetFramework)' == 'net6.0'  Or '$(TargetFramework)' == 'net7.0'">
+  <ItemGroup Condition="'$(TargetFramework)' == 'net7.0'">
     <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.10.0" />
   </ItemGroup>
 
-  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0'">
-	<PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.0.1" />
+  <ItemGroup Condition="'$(TargetFramework)' == 'net10.0' Or '$(TargetFramework)' == 'net11.0'">
+	<PackageReference Include="Microsoft.NET.Test.Sdk" Version="18.13.0" />
   </ItemGroup>
 
   <ItemGroup>

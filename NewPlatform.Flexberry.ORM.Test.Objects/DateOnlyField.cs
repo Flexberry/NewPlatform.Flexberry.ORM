@@ -15,7 +15,7 @@ namespace NewPlatform.Flexberry.ORM.Tests
     })]
     public class DateOnlyField : ICSSoft.STORMNET.DataObject
     {
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
         private System.DateOnly fDateOnlyProp;
         private System.DateOnly? fDateOnlyNullableProp;
         private System.TimeOnly fTimeOnlyProp;
@@ -26,7 +26,7 @@ namespace NewPlatform.Flexberry.ORM.Tests
 
         // *** End programmer edit section *** (DateOnlyField CustomMembers)
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
         public virtual System.DateOnly DateOnlyProp
         {
             get

@@ -553,7 +553,7 @@
                     return string.Format("TO_DATE('{0}', 'YYYY-MM-DD HH24:MI:SS')", dt.ToString("yyyy-MM-dd HH:mm:ss"));
                 }
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
                 if (value is DateOnly dateOnlyVal)
                 {
                     return string.Format("TO_DATE('{0}', 'YYYY-MM-DD')", dateOnlyVal.ToString("yyyy-MM-dd"));
