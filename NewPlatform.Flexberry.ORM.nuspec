@@ -2,7 +2,7 @@
 <package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
   <metadata>
     <id>NewPlatform.Flexberry.ORM</id>
-    <version>8.0.0</version>
+    <version>11.0.0-beta01</version>
     <title>Flexberry ORM</title>
     <authors>New Platform Ltd</authors>
     <owners>New Platform Ltd</owners>
@@ -14,6 +14,11 @@
     <releaseNotes>
 		Added
 		1. Support of .NET 11.
+
+		Changed
+		1. Updated `Unity.Abstractions` up to `5.11.7`.
+		2. Updated `Unity.Container` up to `5.11.11`.
+		3. Updated `System.Reflection.Emit.Lightweight` up to `4.7.0` for .NET 11.
 
 		Removed
 		1. Support of .NET 6.

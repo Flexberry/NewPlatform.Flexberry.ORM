@@ -12,6 +12,7 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 2. Updated `Unity.Container` up to `5.11.11`.
 3. Updated `Microsoft.Data.SqlClient` up to `8.0.0` for .NET 11.
 4. Updated `Npgsql` up to `11.0.0` for .NET 11.
+5. Updated `System.Reflection.Emit.Lightweight` up to `4.7.0` for .NET 11.
 
 ### Deprecated
 
