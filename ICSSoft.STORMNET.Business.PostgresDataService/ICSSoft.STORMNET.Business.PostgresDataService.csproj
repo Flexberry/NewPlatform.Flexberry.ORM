@@ -22,6 +22,10 @@
 		<PackageReference Include="Npgsql" Version="10.0.0" />
 	</ItemGroup>
 
+	<ItemGroup Condition=" '$(TargetFramework)' == 'net11.0'">
+		<PackageReference Include="Npgsql" Version="11.0.0" />
+	</ItemGroup>
+
   <ItemGroup>
     <ProjectReference Include="..\ICSSoft.STORMNET.Business.ExternalLangDef\ICSSoft.STORMNET.Business.ExternalLangDef.csproj" />
     <ProjectReference Include="..\ICSSoft.STORMNET.Business\ICSSoft.STORMNET.Business.csproj" />

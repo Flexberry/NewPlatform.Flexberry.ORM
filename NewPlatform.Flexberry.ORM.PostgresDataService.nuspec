@@ -13,15 +13,13 @@
     <description>Flexberry ORM package.</description>
     <releaseNotes>
 		Added
-		1. Support of NET 10.
-		2. Support of types `DateOnly` and `TimeOnly`.
+		1. Support of .NET 11.
 
 		Changed
-		1. Data services `MSSQLDataService`, `OracleDataService`, `PostgresDataService` need initialization of property `CurrentUser` if `value.FunctionDef.StringedView == "CurrentUser"`.
-		2. Constructor of class `SQLDataService` (`DRDataService`, `MSSQLDataService`, `OracleDataService`, `PostgresDataService`): added dependency injection of `IAuditService` and `ISecurityManager` throught the constructor of `SQLDataService`.
-		3. Version of `NewPlatform.Flexberry.ORM` changed to `8.0.0`.
-		4. Version of `Npgsql` changed to `4.0.17` for `.NETFramework4.5`, to `5.0.18` for `.NETStandard2.0` and upper, to `10.0.0` for `.NET10`.
-		5. Removed support of .NET Core 3.1.
+		1.Updated `Npgsql` up to `11.0.0` for .NET 11.
+
+		Removed
+		1. Support of .NET 6.
 	</releaseNotes>
     <copyright>Copyright New Platform Ltd 2026</copyright>
     <tags>Flexberry ORM</tags>
@@ -46,6 +44,10 @@
 			  <dependency id="NewPlatform.Flexberry.ORM" version="8.0.0" />
 			  <dependency id="Npgsql" version="10.0.0" />
 		  </group>
+		  <group targetFramework="net11.0">
+			  <dependency id="NewPlatform.Flexberry.ORM" version="8.0.0" />
+			  <dependency id="Npgsql" version="11.0.0" />
+		  </group>
 	  </dependencies>
   </metadata>
   <files>
@@ -62,5 +64,8 @@
     <file src="ICSSoft.STORMNET.Business.PostgresDataService\bin\$configuration$\net7.0\ICSSoft.STORMNET.Business.PostgresDataService.XML" target="lib\net7.0\ICSSoft.STORMNET.Business.PostgresDataService.XML" />
 	<file src="ICSSoft.STORMNET.Business.PostgresDataService\bin\$configuration$\net10.0\ICSSoft.STORMNET.Business.PostgresDataService.dll" target="lib\net10.0\ICSSoft.STORMNET.Business.PostgresDataService.dll" />
 	<file src="ICSSoft.STORMNET.Business.PostgresDataService\bin\$configuration$\net10.0\ICSSoft.STORMNET.Business.PostgresDataService.XML" target="lib\net10.0\ICSSoft.STORMNET.Business.PostgresDataService.XML" />
+
+	  <file src="ICSSoft.STORMNET.Business.PostgresDataService\bin\$configuration$\net11.0\ICSSoft.STORMNET.Business.PostgresDataService.dll" target="lib\net11.0\ICSSoft.STORMNET.Business.PostgresDataService.dll" />
+	  <file src="ICSSoft.STORMNET.Business.PostgresDataService\bin\$configuration$\net11.0\ICSSoft.STORMNET.Business.PostgresDataService.XML" target="lib\net11.0\ICSSoft.STORMNET.Business.PostgresDataService.XML" />
   </files>
 </package>

@@ -13,13 +13,10 @@
     <description>Flexberry ORM package.</description>
     <releaseNotes>
 		Added
-		1. Support of NET 10.
+		1. Support of .NET 11.
 
-		Changed
-		1. Data services `MSSQLDataService`, `OracleDataService`, `PostgresDataService` need initialization of property `CurrentUser` if `value.FunctionDef.StringedView == "CurrentUser"`.
-		2. Constructor of class `SQLDataService` (`DRDataService`, `MSSQLDataService`, `OracleDataService`, `PostgresDataService`): added dependency injection of `IAuditService` and `ISecurityManager` throught the constructor of `SQLDataService`.
-		3. Version of `NewPlatform.Flexberry.ORM` changed to `8.0.0`.
-		4. Removed support of .NET Core 3.1.
+		Removed
+		1. Support of .NET 6.
 	</releaseNotes>
     <copyright>Copyright New Platform Ltd 2026</copyright>
     <tags>Flexberry ORM</tags>
@@ -44,6 +41,10 @@
 			<dependency id="NewPlatform.Flexberry.ORM" version="8.0.0" />
 			<dependency id="Oracle.ManagedDataAccess.Core" version="2.19.3" />
 		</group>
+		<group targetFramework="net11.0">
+			<dependency id="NewPlatform.Flexberry.ORM" version="8.0.0" />
+			<dependency id="Oracle.ManagedDataAccess.Core" version="2.19.3" />
+		</group>
     </dependencies>
   </metadata>
   <files>
@@ -60,5 +61,8 @@
     <file src="ICSSoft.STORMNET.Business.OracleDataService\bin\$configuration$\net7.0\ICSSoft.STORMNET.Business.OracleDataService.XML" target="lib\net7.0\ICSSoft.STORMNET.Business.OracleDataService.XML" />
 	<file src="ICSSoft.STORMNET.Business.OracleDataService\bin\$configuration$\net10.0\ICSSoft.STORMNET.Business.OracleDataService.dll" target="lib\net10.0\ICSSoft.STORMNET.Business.OracleDataService.dll" />
 	<file src="ICSSoft.STORMNET.Business.OracleDataService\bin\$configuration$\net10.0\ICSSoft.STORMNET.Business.OracleDataService.XML" target="lib\net10.0\ICSSoft.STORMNET.Business.OracleDataService.XML" />
+
+	  <file src="ICSSoft.STORMNET.Business.OracleDataService\bin\$configuration$\net11.0\ICSSoft.STORMNET.Business.OracleDataService.dll" target="lib\net11.0\ICSSoft.STORMNET.Business.OracleDataService.dll" />
+	  <file src="ICSSoft.STORMNET.Business.OracleDataService\bin\$configuration$\net11.0\ICSSoft.STORMNET.Business.OracleDataService.XML" target="lib\net11.0\ICSSoft.STORMNET.Business.OracleDataService.XML" />
   </files>
 </package>
