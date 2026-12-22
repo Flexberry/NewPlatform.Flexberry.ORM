@@ -399,7 +399,7 @@
                     new Type[] { },
                     new[] { typeof(string) });
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
                 // typeof(DateOnly)
                 AddPredifinedConvertion(
                     typeof(DateOnly),

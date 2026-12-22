@@ -55,11 +55,6 @@ jobs:
 
       # Building requires an up-to-date .NET SDK.
 
-      - name: Install .NET 6.0
-        uses: actions/setup-dotnet@v4
-        with:
-          dotnet-version: 6.0.x
-
       - name: Install .NET 7.0
         uses: actions/setup-dotnet@v4
         with:
@@ -69,6 +64,11 @@ jobs:
         uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 10.0.x
+
+      - name: Install .NET 11.0
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 11.0.x
 
       - name: Install Mono ${{ env.MONO_VERSION }}
         run: |
@@ -92,14 +92,14 @@ jobs:
       - name: Compile code
         run: dotnet build --no-restore -v q /p:WarningLevel=0 -c Debug "Flexberry ORM.sln"
 
-      - name: Test on dotnet 6.0
-        run: dotnet test ./NewPlatform.Flexberry.ORM.Tests/bin/Debug/net6.0/NewPlatform.Flexberry.ORM.Tests.dll
-
       - name: Test on dotnet 7.0
         run: dotnet test ./NewPlatform.Flexberry.ORM.Tests/bin/Debug/net7.0/NewPlatform.Flexberry.ORM.Tests.dll
 
       - name: Test on dotnet 10.0
         run: dotnet test ./NewPlatform.Flexberry.ORM.Tests/bin/Debug/net10.0/NewPlatform.Flexberry.ORM.Tests.dll
+
+      - name: Test on dotnet 11.0
+        run: dotnet test ./NewPlatform.Flexberry.ORM.Tests/bin/Debug/net11.0/NewPlatform.Flexberry.ORM.Tests.dll
 
       - name: Wait before mono tests (to reduce SIGSEGV risk)
         run: sleep 15
@@ -107,14 +107,14 @@ jobs:
       - name: Test under mono
         run: mono ./testrunner/xunit.runner.console.$XUNIT_RUNNER/tools/net461/xunit.console.exe ./NewPlatform.Flexberry.ORM.Tests/bin/Debug/net461/NewPlatform.Flexberry.ORM.Tests.dll
 
-      - name: Integration test on dotnet 6.0
-        run: dotnet test ./NewPlatform.Flexberry.ORM.IntegratedTests/bin/Debug/net6.0/NewPlatform.Flexberry.ORM.IntegratedTests.dll
-
       - name: Integration test on dotnet 7.0
         run: dotnet test ./NewPlatform.Flexberry.ORM.IntegratedTests/bin/Debug/net7.0/NewPlatform.Flexberry.ORM.IntegratedTests.dll
 
       - name: Integration test on dotnet 10.0
         run: dotnet test ./NewPlatform.Flexberry.ORM.IntegratedTests/bin/Debug/net10.0/NewPlatform.Flexberry.ORM.IntegratedTests.dll
+
+      - name: Integration test on dotnet 11.0
+        run: dotnet test ./NewPlatform.Flexberry.ORM.IntegratedTests/bin/Debug/net11.0/NewPlatform.Flexberry.ORM.IntegratedTests.dll
 
       - name: Wait before mono integration tests (to reduce SIGSEGV risk)
         run: sleep 15
@@ -161,10 +161,6 @@ jobs:
       # "a newer version is already installed" install errors.
 
       # Building requires an up-to-date .NET SDK.
-      - name: Install .NET 6.0
-        uses: actions/setup-dotnet@v4
-        with:
-          dotnet-version: 6.0.x
 
       - name: Install .NET 7.0
         uses: actions/setup-dotnet@v4
@@ -175,6 +171,11 @@ jobs:
         uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 10.0.x
+
+      - name: Install .NET 11.0
+        uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 11.0.x
 
       - name: Install Mono ${{ env.MONO_VERSION }}
         run: |
@@ -198,14 +199,14 @@ jobs:
       - name: Compile code
         run: dotnet build --no-restore -v q /p:WarningLevel=0 -c Debug "Flexberry ORM.sln"
 
-      - name: Test on dotnet 6.0
-        run: dotnet test ./NewPlatform.Flexberry.ORM.Tests/bin/Debug/net6.0/NewPlatform.Flexberry.ORM.Tests.dll
-
       - name: Test on dotnet 7.0
         run: dotnet test ./NewPlatform.Flexberry.ORM.Tests/bin/Debug/net7.0/NewPlatform.Flexberry.ORM.Tests.dll
 
       - name: Test on dotnet 10.0
         run: dotnet test ./NewPlatform.Flexberry.ORM.Tests/bin/Debug/net10.0/NewPlatform.Flexberry.ORM.Tests.dll
+
+      - name: Test on dotnet 11.0
+        run: dotnet test ./NewPlatform.Flexberry.ORM.Tests/bin/Debug/net11.0/NewPlatform.Flexberry.ORM.Tests.dll
 
       - name: Wait before mono tests (to reduce SIGSEGV risk)
         run: sleep 15
@@ -213,14 +214,14 @@ jobs:
       - name: Test under mono
         run: mono ./testrunner/xunit.runner.console.$XUNIT_RUNNER/tools/net461/xunit.console.exe ./NewPlatform.Flexberry.ORM.Tests/bin/Debug/net461/NewPlatform.Flexberry.ORM.Tests.dll
 
-      - name: Integration test on dotnet 6.0
-        run: dotnet test ./NewPlatform.Flexberry.ORM.IntegratedTests/bin/Debug/net6.0/NewPlatform.Flexberry.ORM.IntegratedTests.dll
-
       - name: Integration test on dotnet 7.0
         run: dotnet test ./NewPlatform.Flexberry.ORM.IntegratedTests/bin/Debug/net7.0/NewPlatform.Flexberry.ORM.IntegratedTests.dll
 
       - name: Integration test on dotnet 10.0
         run: dotnet test ./NewPlatform.Flexberry.ORM.IntegratedTests/bin/Debug/net10.0/NewPlatform.Flexberry.ORM.IntegratedTests.dll
+
+      - name: Integration test on dotnet 11.0
+        run: dotnet test ./NewPlatform.Flexberry.ORM.IntegratedTests/bin/Debug/net11.0/NewPlatform.Flexberry.ORM.IntegratedTests.dll
 
       - name: Wait before mono integration tests (to reduce SIGSEGV risk)
         run: sleep 15

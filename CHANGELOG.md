@@ -5,10 +5,19 @@ This project adheres to [Semantic Versioning](http://semver.org/).
 ## [Unreleased]
 
 ### Added
+1. Support of .NET 11.
+
+### Changed
+1. Updated `Unity.Abstractions` up to `5.11.7`.
+2. Updated `Unity.Container` up to `5.11.11`.
+3. Updated `Microsoft.Data.SqlClient` up to `8.0.0` for .NET 11.
+4. Updated `Npgsql` up to `11.0.0` for .NET 11.
+5. Updated `System.Reflection.Emit.Lightweight` up to `4.7.0` for .NET 11.
 
 ### Deprecated
 
 ### Removed
+1. Building under .NET 6.
 
 ### Fixed
 

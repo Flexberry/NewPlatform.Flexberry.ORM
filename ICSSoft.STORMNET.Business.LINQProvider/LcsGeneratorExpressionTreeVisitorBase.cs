@@ -484,7 +484,7 @@
                 _stacksHolder.PushParam(new VariableDef(_ldef.BoolType, varname));
             }
             else if (memberType == typeof(DateTime) || memberType == typeof(DayOfWeek)
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
                  || memberType == typeof(DateOnly) || memberType == typeof(TimeOnly)
 #endif
                  || memberType == typeof(TimeSpan) || memberType == typeof(NullableDateTime))
@@ -496,7 +496,7 @@
                     _stacksHolder.PushParam(_ldef.GetFunction(UtilsLcs.GetFunctionByName(memberName), param));
                 }
                 else if (declaringType == typeof(DateTime) || declaringType == typeof(TimeSpan)
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
                      || declaringType == typeof(DateOnly) || declaringType == typeof(TimeOnly)
 #endif
                      || declaringType == typeof(NullableDateTime))
@@ -1125,7 +1125,7 @@
                 return _ldef.NumericType;
             }
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
             if (memberType == typeof(DateTime) || memberType == typeof(NullableDateTime) || memberType == typeof(DateOnly) || memberType == typeof(TimeOnly))
 #else
             if (memberType == typeof(DateTime) || memberType == typeof(NullableDateTime))
@@ -1191,7 +1191,7 @@
             // Если родитель этого Member предыдущий Member
             if (ReferenceEquals(_previosVisitedMemberExpression, expression.Expression) ||
                 value != null &&
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
                 (value.Type == typeof(DateTime) || value.Type == typeof(DateOnly) || value.Type == typeof(TimeOnly)) &&
 #else
                 value.Type == typeof(DateTime) &&

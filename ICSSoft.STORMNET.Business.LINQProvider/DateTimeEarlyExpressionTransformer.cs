@@ -43,7 +43,7 @@
                 }
 
                 var member = UtilsLcs.GetObjectPropertyValue(expression, "Member");
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
                 if (member.DeclaringType == typeof(DateTime) || member.DeclaringType == typeof(DateOnly) || member.DeclaringType == typeof(TimeOnly))
 #else
                 if (member.DeclaringType == typeof(DateTime))

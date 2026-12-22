@@ -385,7 +385,7 @@ namespace ICSSoft.STORMNET.Business
                     return "'" + dateTime.ToString("yyyyMMdd HH:mm:ss.fff") + "'";
                 }
 
-#if NET6_0_OR_GREATER
+#if NET7_0_OR_GREATER
                 if (valueType == typeof(DateOnly))
                 {
                     return "'" + ((DateOnly)value).ToString("yyyyMMdd", System.Globalization.CultureInfo.InvariantCulture) + "'";
